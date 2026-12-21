@@ -1,0 +1,4 @@
+group,value,unit
+tfidf,646.92,ms
+semantic,33.2,ms
+full,156.15,ms
